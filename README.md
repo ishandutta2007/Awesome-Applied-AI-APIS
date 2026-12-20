@@ -137,6 +137,9 @@ The open-source AI ecosystem provides production-grade models and inference back
 - **[open-webui/open-webui](https://github.com/open-webui/open-webui)** <a href="https://github.com/open-webui/open-webui/stargazers"><img src="https://img.shields.io/github/stars/open-webui/open-webui?style=social" alt="GitHub_Stars"/></a>
   - **User-friendly AI web interface for local & cloud models.** MIT licensed. Built-in RAG document parsing, RBAC user permissions, OpenAI API compatibility, offline operation.
 
+- **[ai-dashboad/ai-panel](https://github.com/ai-dashboad/ai-panel)** <a href="https://github.com/ai-dashboad/ai-panel/stargazers"><img src="https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social" alt="GitHub_Stars"/></a>
+  - **MIT-licensed self-hosted AI API gateway and token relay.** Written in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
+
 ---
 
 ## 📊 Market Analysis & Sector Fragmentation
